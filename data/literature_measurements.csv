@@ -1,0 +1,11 @@
+record_id,study,year,organism,gram_group,measurement,condition,value,unit,interpretation,not_equivalent_to,source_url
+M01,Moreira et al.,2022,Escherichia coli,Gram-negative,liposome-associated stained-cell fraction,1 mM,12,percent,형광 표지 조건에서 관찰된 stained-cell fraction,세포질 내 핵산 전달 또는 유전자 발현,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+M02,Moreira et al.,2022,Escherichia coli,Gram-negative,liposome-associated stained-cell fraction,5 mM,91,percent,형광 표지 조건에서 관찰된 stained-cell fraction,세포질 내 핵산 전달 또는 유전자 발현,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+M03,Moreira et al.,2022,Pseudomonas fluorescens,Gram-negative,liposome-associated stained-cell fraction,5 mM,69,percent,형광 표지 조건에서 관찰된 stained-cell fraction,세포질 내 핵산 전달 또는 유전자 발현,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+M04,Moreira et al.,2022,Listeria innocua,Gram-positive,liposome-associated stained-cell fraction,5 mM,79,percent,형광 표지 조건에서 관찰된 stained-cell fraction,세포질 내 핵산 전달 또는 유전자 발현,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+M05,Moreira et al.,2022,Staphylococcus epidermidis,Gram-positive,liposome-associated stained-cell fraction,5 mM,90,percent,형광 표지 조건에서 관찰된 stained-cell fraction,세포질 내 핵산 전달 또는 유전자 발현,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+M06,Moreira et al.,2022,all four tested species,Multiple,liposome-associated stained-cell fraction,10 mM,100,percent,논문에서 제시한 10 mM 조건의 stained-cell fraction,세포질 내 핵산 전달 또는 유전자 발현,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+V01,Moreira et al.,2022,Escherichia coli,Gram-negative,cell viability reduction,5 mM,79,percent,해당 조건에서 보고된 세포 생존율 감소율,전달 효율,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+V02,Moreira et al.,2022,Pseudomonas fluorescens,Gram-negative,cell viability reduction,5 mM,64,percent,해당 조건에서 보고된 세포 생존율 감소율,전달 효율,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+V03,Moreira et al.,2022,Listeria innocua,Gram-positive,cell viability reduction,5 mM,99.5,percent,해당 조건에서 보고된 세포 생존율 감소율,전달 효율,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/
+V04,Moreira et al.,2022,Staphylococcus epidermidis,Gram-positive,cell viability reduction,5 mM,85,percent,해당 조건에서 보고된 세포 생존율 감소율,전달 효율,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/

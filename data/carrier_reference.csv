@@ -1,0 +1,3 @@
+carrier_id,carrier,study,year,cargo_type,particle_size_nm,zeta_potential_mV,PDI,encapsulation_efficiency_percent,important_condition,source_url
+LNP470,LNP 470,LNP-mediated CRISPR-Cas13a Delivery for the Control of Bacterial Infection,2025,plasmid DNA,134,20.5,0.165,76,논문 조건에서 세균 외피를 약화시키는 보조 전처리 사용,https://pmc.ncbi.nlm.nih.gov/articles/PMC11912093/
+LNP496,LNP 496,LNP-mediated CRISPR-Cas13a Delivery for the Control of Bacterial Infection,2025,plasmid DNA,110.9,17.1,0.18,71,DSPE-PEG-mannose 2 mol%; 세균 외피 약화 보조 전처리 조건,https://pmc.ncbi.nlm.nih.gov/articles/PMC11912093/

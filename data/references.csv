@@ -1,0 +1,7 @@
+ref_id,reference,year,topic,doi_or_url,scope_note
+REF01,Silhavy TJ; Kahne D; Walker S. The bacterial cell envelope. Cold Spring Harb Perspect Biol.,2010,bacterial envelope,https://pmc.ncbi.nlm.nih.gov/articles/PMC2857177/,세균 세포 외피 구조의 기초
+REF02,Vergalli J et al. Porins and small-molecule translocation across the outer membrane of Gram-negative bacteria. Nat Rev Microbiol.,2020,porins and outer membrane,https://doi.org/10.1038/s41579-019-0294-2,그람 음성균 외막과 포린의 선택적 투과
+REF03,Moreira et al. Liposome Delivery of Nucleic Acids in Bacteria: Toward In Vivo Labeling of Human Microbiota.,2022,liposome-bacteria interaction,https://pmc.ncbi.nlm.nih.gov/articles/PMC9775462/,형광 표지 및 리포좀 상호작용; stained-cell fraction을 기능적 핵산 전달과 구분
+REF04,Lipid Nanoparticle-Mediated CRISPR-Cas13a Delivery for the Control of Bacterial Infection.,2025,LNP and bacterial delivery,https://pmc.ncbi.nlm.nih.gov/articles/PMC11912093/,플라스미드 DNA 전달 연구; 특정 보조 전처리 조건 포함
+REF05,Hou X et al. Lipid nanoparticles for mRNA delivery. Nat Rev Mater.,2021,mRNA-LNP in mammalian cells,https://doi.org/10.1038/s41578-021-00358-0,포유류 세포의 LNP 전달 개요; 세균 경로에 직접 일반화하지 않음
+REF06,The Gram-negative permeability barrier: tipping the balance of the in and the out. mBio.,2023,Gram-negative permeability,https://journals.asm.org/doi/full/10.1128/mbio.01205-23,그람 음성균 외막 투과 장벽 관련 리뷰
